@@ -1,0 +1,9 @@
+# Test Cases for index2.html
+
+| Test ID | Test Case | Precondition | Test Steps | Expected Result |
+|---|---|---|---|---|
+| TC-01 | Verify the dashboard loads | Open `index2.html` through the Vite development server. | 1. Load the page in a browser.<br>2. Inspect the visible page heading. | The page loads without errors and displays the heading **Stock Market Dashboard**. |
+| TC-02 | Verify the market table structure | The dashboard is open and stock data is available. | 1. Locate the market table.<br>2. Inspect the column headings. | The table has the caption **Market stocks** and columns for **Company**, **Symbol**, **Price**, **Daily change**, and **Details**. |
+| TC-03 | Verify stock search filters by symbol or company | The dashboard contains Apple, Microsoft, and NVIDIA stock entries. | 1. Enter `nvda` in the **Search stocks** field.<br>2. Enter `MICROSOFT` in the search field. | The first search shows NVIDIA Corporation and hides Apple and Microsoft. The second search shows Microsoft Corporation and hides Apple and NVIDIA. |
+| TC-04 | Verify stock price, change, and empty-search behavior | The dashboard is open with the sample stock data. | 1. Verify the Apple and Microsoft prices.<br>2. Verify the positive, negative, and unchanged change values.<br>3. Search for `NOT-A-STOCK`. | Prices are formatted as US dollars (for example, **$189.42**). Positive changes include `+`, negative changes have `-`, and zero is unchanged. Searching for a nonexistent stock shows **No stocks found.** |
+| TC-05 | Verify clearing search and selecting a stock | The dashboard is open with the sample stock data. | 1. Enter `AAPL` in the search field.<br>2. Clear the search field.<br>3. Click **View AAPL**. | Filtering shows only Apple; clearing the field restores all stocks; clicking the AAPL button invokes the stock selection action with the Apple stock record. |
